@@ -40,7 +40,7 @@ class CostCalculator
   end
 
   def total_cost_per_build
-    slicing_data.total_cost_from_line_items_per_build
+    slicing_data.total_cost_from_line_items_per_build * slicing_data.number_of_parts
   end
 
   def total_cost_per_part

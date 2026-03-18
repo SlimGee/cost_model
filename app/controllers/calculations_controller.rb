@@ -107,6 +107,7 @@ class CalculationsController < ApplicationController
       :cost_volatility,
       :revenue_volatility,
       :monte_carlo_iterations,
+      :number_of_parts,
       cost_line_items_attributes: %i[
         id
         category

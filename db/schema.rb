@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_01_11_170657) do
+ActiveRecord::Schema[8.1].define(version: 2026_03_18_003534) do
   create_table "cost_line_items", force: :cascade do |t|
     t.string "category", null: false
     t.datetime "created_at", null: false
@@ -116,6 +116,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_01_11_170657) do
     t.decimal "material_utilization", default: "0.6"
     t.decimal "minimum_acceptable_return", precision: 5, scale: 2
     t.integer "monte_carlo_iterations"
+    t.integer "number_of_parts", default: 1
     t.decimal "part_height"
     t.decimal "part_mass"
     t.string "part_name"
